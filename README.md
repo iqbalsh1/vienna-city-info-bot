@@ -53,9 +53,6 @@ cp .env.example .env
 ```bash
 python src/city_info_bot.py
 ```
-
----
-
 ---
 
 ## Tech Stack
